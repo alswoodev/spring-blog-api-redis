@@ -2,7 +2,7 @@
 **(Educational Project)** A high-performance Blog API built with Spring Boot and Redis. This project serves as a comprehensive guide on architecting a multilingual blogging system capable of handling medium-scale traffic while maintaining operational stability.
 
 ## 📖 Introduction
-This project is a robust back-end implementation of a blogging service, engineered to balance performance and maintainability. By leveraging **Redis** for distributed caching, the system is optimized for read-heavy workloads common in content platforms.
+This project is a back-end implementation of a blogging service, engineered to balance performance and maintainability. By leveraging **Redis** for distributed caching, the system is optimized for read-heavy workloads common in content platforms.
 
 This project also includes performance testing code. The test scenario benchmarks the system using real-world traffic distribution models. Running this test demonstrates that using a cache leads to higher performance, lower latency, and higher RPS.
 
@@ -13,10 +13,10 @@ This project also includes performance testing code. The test scenario benchmark
 * **S3-based Media Management**: Decoupled media storage using AWS S3. This ensures a **stateless architecture**, allowing horizontal scaling of application servers without local file dependency.
 * **Zipf-based Performance Testing**: Validated system resilience using **Zipfian distribution** (the 80/20 rule) to simulate realistic "hot-content" traffic patterns.
 
-### 🛡️ Enterprise-Grade Cross-Cutting Concerns (AOP)
+### 🛡️ Cross-Cutting Concerns (AOP)
 * **Declarative Validation**: Implements **Annotation-based Validation** using `@Valid` and custom constraints to decouple data integrity checks from business logic.
 * **Global Exception Handling**: Centralized error management via `@ControllerAdvice` and AOP, ensuring consistent, user-friendly, and localized error responses across all modules.
-* **Non-blocking Observability**: Implements a structured asynchronous logging strategy using **Log4j2** and AOP to track execution flows and performance metrics without impacting request latency.
+* **Non-blocking Observability**: Implements a structured logging strategy using **Log4j2** and AOP to track execution flows and performance metrics without impacting request latency.
 
 ### 🌐 UX & DX
 * **Multilingual Support (i18n)**: Integrated Internationalization for system messages and exception handling, providing a localized experience for a global user base.
